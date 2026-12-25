@@ -1,0 +1,25 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  smoke-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: python -m pip install -r requirements.txt
+      - run: python -m py_compile invoice_automation.py
+      - name: Run sample invoice generation
+        run: |
+          python invoice_automation.py
+          test -f invoice_summary.xlsx
+          test -f invoices/INV-1001.pdf
+          test -f invoices/INV-1002.pdf

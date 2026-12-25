@@ -6,6 +6,8 @@ Turn an Excel order sheet into one PDF invoice per row and a single workbook for
 
 ## From one row to one invoice
 
+![Sample PDF invoice generated from orders.xlsx](docs/previews/sample-invoice.png)
+
 The first sample order bills one unit of website maintenance at ₹5,000. With the sample tax rate of 18%, the invoice total is ₹5,900. The script writes the PDF to `invoices/INV-1001.pdf` and adds the invoice number, client, total, due date and file path to the summary.
 
 | Input | Output |
