@@ -1,5 +1,7 @@
 # Invoice automation
 
+[![CI](https://github.com/Karma-tic/invoicing-automation/actions/workflows/ci.yml/badge.svg)](https://github.com/Karma-tic/invoicing-automation/actions/workflows/ci.yml)
+
 Turn an Excel order sheet into one PDF invoice per row and a single workbook for tracking amounts and due dates. The Python script uses pandas for spreadsheet processing and ReportLab for PDF generation.
 
 [Sample orders](orders.xlsx) · [Example invoice](invoices/INV-1001.pdf) · [Summary workbook](invoice_summary.xlsx) · [Python source](invoice_automation.py)
